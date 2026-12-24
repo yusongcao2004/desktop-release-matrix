@@ -1,0 +1,5 @@
+platform,architecture,os_version,zip_unpack,cli_cold_start,cancel_save_bytes,v1_to_v2,theme_resource_load,window_launch,native_save_dialog,visual_theme,gatekeeper
+macOS,arm64,26.2,PASS,PASS,PASS,PASS,PASS,,,,
+macOS,x86_64,,,,,,,,,,
+Windows,,,,,,,,,,,
+Linux,,,,,,,,,,,
